@@ -1,0 +1,8 @@
+*/pr_logs/
+data/
+.idea/
+.vscode/
+*.log
+*.tmp
+index_dir/
+
